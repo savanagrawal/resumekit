@@ -1,0 +1,88 @@
+{
+  "format_version": 1,
+  "fictional": true,
+  "candidate": {
+    "name": "Maya Chen",
+    "headline": "Platform Engineer",
+    "contact": [
+      "London, UK",
+      "maya.chen@example.com"
+    ]
+  },
+  "resume": {
+    "summary": "Software engineer working on CI/CD, containerised development environments and on-call tooling. Builds Python services and maintains the tools teams use to deploy and support them.",
+    "sections": [
+      {
+        "title": "Experience",
+        "entries": [
+          {
+            "heading": "Software Engineer",
+            "detail": ", Kestrel Commerce",
+            "dates": "May 2022 - Present",
+            "meta": "London, UK",
+            "bullets": [
+              "Moved two services to GitHub Actions and added automated rollback checks. Deployments fell from 18 minutes to 7.",
+              "Added Grafana alerts for payment failures and wrote a runbook that the on-call team used to triage incidents.",
+              "Added idempotency keys to the refund API and wrote integration tests for duplicate requests and timeouts.",
+              "Cut p95 checkout API latency from 420 ms to 190 ms by batching PostgreSQL queries in the payment service."
+            ]
+          },
+          {
+            "heading": "Junior Software Engineer",
+            "detail": ", Cedarline Systems",
+            "dates": "Sep 2019 - Apr 2022",
+            "meta": "Manchester, UK",
+            "bullets": [
+              "Containerised the test environment with Docker so developers could run integration tests locally.",
+              "Added contract tests for the order API and documented how client teams could migrate to the new endpoints.",
+              "Built Python and FastAPI endpoints for order tracking and wrote PostgreSQL migrations for new order fields."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Selected Project",
+        "entries": [
+          {
+            "heading": "Payment replay tool",
+            "text": "Built a Python CLI that replays redacted payment events against a local service. Developers used it to reproduce timeout and duplicate-refund scenarios without connecting to production."
+          }
+        ]
+      },
+      {
+        "title": "Technical Skills",
+        "entries": [
+          {
+            "heading": "Languages and tools",
+            "text": "Python, SQL, PostgreSQL, FastAPI, Airflow, Docker, GitHub Actions, Grafana, pytest"
+          }
+        ]
+      },
+      {
+        "title": "Education",
+        "entries": [
+          {
+            "heading": "BSc Computer Science | Westhaven University",
+            "dates": "2019"
+          }
+        ]
+      }
+    ]
+  },
+  "letter": {
+    "date": "13 December 2026",
+    "recipient": [
+      "Hiring Manager",
+      "Fictional Vela Infrastructure"
+    ],
+    "subject": "Application for Platform Engineer",
+    "salutation": "Dear Hiring Manager,",
+    "paragraphs": [
+      "I am applying for the Platform Engineer role because I enjoy making changes easier to ship and safer to roll back. At Kestrel Commerce I help deploy and operate the payment services I work on.",
+      "I moved two services to GitHub Actions and added automated rollback checks. The deployment process went from 18 minutes to 7. I also added Grafana alerts for payment failures and documented how to triage them.",
+      "At Cedarline Systems I containerised our test environment so developers could run integration tests locally. I would bring that experience to Vela's work on shared deployment and development tooling."
+    ],
+    "closing": "Kind regards,",
+    "signature": "Maya Chen"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "format_version": 1,
+  "fictional": true,
+  "candidate": {
+    "name": "Maya Chen",
+    "headline": "Data Engineer",
+    "contact": [
+      "London, UK",
+      "maya.chen@example.com"
+    ]
+  },
+  "resume": {
+    "summary": "Software engineer who builds Python and SQL data jobs for payment reconciliation. Has worked on daily ingestion, record validation and tracking mismatches between source data and the finance ledger.",
+    "sections": [
+      {
+        "title": "Experience",
+        "entries": [
+          {
+            "heading": "Software Engineer",
+            "detail": ", Kestrel Commerce",
+            "dates": "May 2022 - Present",
+            "meta": "London, UK",
+            "bullets": [
+              "Built an Airflow job that reconciled 120,000 payment records a day with the finance ledger and flagged unmatched transactions.",
+              "Cut p95 checkout API latency from 420 ms to 190 ms by batching PostgreSQL queries in the payment service.",
+              "Added Grafana alerts for payment failures and wrote a runbook that the on-call team used to triage incidents."
+            ]
+          },
+          {
+            "heading": "Junior Software Engineer",
+            "detail": ", Cedarline Systems",
+            "dates": "Sep 2019 - Apr 2022",
+            "meta": "Manchester, UK",
+            "bullets": [
+              "Converted daily CSV imports into PostgreSQL jobs with validation for missing order IDs and duplicate rows.",
+              "Built Python and FastAPI endpoints for order tracking and wrote PostgreSQL migrations for new order fields.",
+              "Added contract tests for the order API and documented how client teams could migrate to the new endpoints."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Selected Project",
+        "entries": [
+          {
+            "heading": "Payment replay tool",
+            "text": "Built a Python CLI that replays redacted payment events against a local service. Developers used it to reproduce timeout and duplicate-refund scenarios without connecting to production."
+          }
+        ]
+      },
+      {
+        "title": "Technical Skills",
+        "entries": [
+          {
+            "heading": "Languages and tools",
+            "text": "Python, SQL, PostgreSQL, FastAPI, Airflow, Docker, GitHub Actions, Grafana, pytest"
+          }
+        ]
+      },
+      {
+        "title": "Education",
+        "entries": [
+          {
+            "heading": "BSc Computer Science | Westhaven University",
+            "dates": "2019"
+          }
+        ]
+      }
+    ]
+  },
+  "letter": {
+    "date": "13 December 2026",
+    "recipient": [
+      "Hiring Manager",
+      "Fictional Meridian Analytics"
+    ],
+    "subject": "Application for Data Engineer",
+    "salutation": "Dear Hiring Manager,",
+    "paragraphs": [
+      "I am applying for the Data Engineer role because I like working on the checks that make data useful to the people who rely on it. At Kestrel Commerce I build Python and SQL jobs alongside my payment API work.",
+      "I built an Airflow job that reconciled 120,000 payment records a day with the finance ledger and flagged unmatched transactions. At Cedarline Systems I moved daily CSV imports into PostgreSQL jobs and added checks for missing order IDs and duplicate rows.",
+      "I would bring that experience with reconciliation and validation to Meridian's ingestion work. Thank you for considering my application."
+    ],
+    "closing": "Kind regards,",
+    "signature": "Maya Chen"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "fictional": true,
+  "candidate": {
+    "name": "Alex Morgan",
+    "headline": "Education Operations Manager",
+    "contact": [
+      "Cardiff, United Kingdom",
+      "alex.morgan@example.com"
+    ]
+  },
+  "resume": {
+    "summary": "Education operations manager with eight years in adult and community learning. Leads a six-person administration team and coordinates timetabling, staff onboarding and attendance reporting across three centres. Experienced in keeping evening and weekend provision running when tutor availability or room capacity changes.",
+    "sections": [
+      {
+        "title": "Experience",
+        "entries": [
+          {
+            "heading": "Education Operations Manager",
+            "meta": "Cardiff, UK",
+            "bullets": [
+              "Build term timetables for 85 weekly classes across three centres, checking tutor availability, room capacity and accessibility before publishing schedules.",
+              "Introduced a shared tutor cover register and daily room check. Same-day class cancellations fell from 14 to 5 between comparable autumn and spring terms.",
+              "Line-manage six administrators, setting weekly priorities, running one-to-ones and rotating enrolment and evening support duties across the team.",
+              "Reworked joining checklists and induction bookings for 24 tutors and support staff. The share completing induction before their first class rose from 71% to 92% over two intakes.",
+              "Built an Excel attendance report for centre leads, with a named owner for each missing register. Reduced outstanding registers from 26 to 8 over six weeks.",
+              "Coordinated staffing, accessible room bookings and registration for four open evenings serving 320 prospective learners. Passed unresolved enquiries to course advisers for follow-up."
+            ],
+            "dates": "Apr 2022 - Present",
+            "detail": ", Merefield Adult Learning"
+          },
+          {
+            "heading": "Centre Operations Coordinator",
+            "meta": "Swansea, UK",
+            "bullets": [
+              "Scheduled classrooms and tutor cover for 40 weekly evening courses, confirming changes with tutors, reception and learners.",
+              "Processed about 180 enrolments per term and set up a single waiting list so course administrators could offer late places in the correct order.",
+              "Maintained learner records and prepared weekly attendance summaries. Worked with course leads to correct register discrepancies before month-end reporting.",
+              "Organised two termly induction days, arranging room access, staff briefings and check-in for learners who needed additional support."
+            ],
+            "dates": "Sep 2018 - Mar 2022",
+            "detail": ", Fernbank Community College"
+          }
+        ]
+      },
+      {
+        "title": "Selected Project",
+        "entries": [
+          {
+            "heading": "Enrolment handover for evening courses",
+            "text": "Piloted a shared handover between enrolment and reception for 12 evening courses. Used a short checklist to flag access needs, late enrolments and room changes. The centre adopted the checklist for the following term."
+          }
+        ]
+      },
+      {
+        "title": "Skills",
+        "entries": [
+          {
+            "heading": "Education operations",
+            "text": "Timetabling, tutor cover, line management, induction, learner records and accessible events. Excel pivot tables, shared calendars and Microsoft Teams."
+          }
+        ]
+      },
+      {
+        "title": "Education",
+        "entries": [
+          {
+            "heading": "BA (Hons) Business and Management | Westhaven University",
+            "meta": "Level 3 Award in Education and Training, 2020",
+            "dates": "2018"
+          }
+        ]
+      }
+    ]
+  },
+  "letter": {
+    "date": "12 December 2026",
+    "recipient": [
+      "Hiring Manager",
+      "Alder Quay Learning Trust"
+    ],
+    "subject": "Application for Education Operations Manager | AQL-204",
+    "salutation": "Dear Hiring Manager,",
+    "paragraphs": [
+      "I would welcome the opportunity to coordinate education operations across Alder Quay's three adult learning centres. Sharing tutors and classrooms between sites is familiar territory from my current role at Merefield Adult Learning, where I lead an administration team and coordinate the timetable for 85 weekly classes.",
+      "When tutor absences increased, our administrators had to check several schedules before they could offer cover. I asked the team to record cover availability in one place and added a short room check to the daily handover. This gave reception and teaching staff the same information when a class moved. Same-day cancellations fell from 14 to 5 between the autumn and spring terms we compared.",
+      "I took a similar approach to staff induction. Tutors were receiving joining instructions from different teams, and some arrived before their induction was complete. I introduced a shared checklist with a named administrator for each new starter and arranged induction bookings before first teaching dates. Across two intakes, the share completing induction before their first class rose from 71% to 92%.",
+      "I would bring that same attention to schedules and handovers to Alder Quay, alongside experience of supervising administrators, maintaining attendance records and coordinating enrolment events. Thank you for considering my application."
+    ],
+    "closing": "Kind regards,",
+    "signature": "Alex Morgan"
+  }
+}

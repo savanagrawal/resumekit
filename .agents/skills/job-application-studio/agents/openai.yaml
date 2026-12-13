@@ -1,0 +1,4 @@
+interface:
+  display_name: "ResumeKit: CVs & Cover Letters"
+  short_description: "Tailor CVs and cover letters; export checked PDFs"
+  default_prompt: "Use $job-application-studio to tailor my resume and cover letter to a job description and export both PDFs."

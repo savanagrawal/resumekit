@@ -1,0 +1,13 @@
+{
+  "name": "Classic",
+  "description": "Single-column CV and matching cover letter, with body contact information.",
+  "page_size": "A4",
+  "margin_pt": 32,
+  "ink": "#151515",
+  "accent": "#202020",
+  "muted": "#363636",
+  "body_size_pt": 11,
+  "body_leading_pt": 13.5,
+  "letter_size_pt": 11,
+  "letter_leading_pt": 16
+}

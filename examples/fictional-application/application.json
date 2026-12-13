@@ -1,0 +1,91 @@
+{
+  "format_version": 1,
+  "fictional": true,
+  "candidate": {
+    "name": "Maya Chen",
+    "headline": "Software Engineer | Payments",
+    "contact": [
+      "London, UK",
+      "maya.chen@example.com"
+    ]
+  },
+  "resume": {
+    "summary": "Software engineer with seven years of experience building Python APIs and data jobs. Works on checkout and refunds at Kestrel Commerce, from database performance and testing through deployment and on-call support.",
+    "sections": [
+      {
+        "title": "Experience",
+        "entries": [
+          {
+            "heading": "Software Engineer",
+            "detail": ", Kestrel Commerce",
+            "dates": "May 2022 - Present",
+            "meta": "London, UK",
+            "bullets": [
+              "Cut p95 checkout API latency from 420 ms to 190 ms by batching PostgreSQL queries in the payment service.",
+              "Added idempotency keys to the refund API and wrote integration tests for duplicate requests and timeouts.",
+              "Moved two services to GitHub Actions and added automated rollback checks. Deployments fell from 18 minutes to 7.",
+              "Built an Airflow job that reconciled 120,000 payment records a day with the finance ledger and flagged unmatched transactions.",
+              "Added Grafana alerts for payment failures and wrote a runbook that the on-call team used to triage incidents."
+            ]
+          },
+          {
+            "heading": "Junior Software Engineer",
+            "detail": ", Cedarline Systems",
+            "dates": "Sep 2019 - Apr 2022",
+            "meta": "Manchester, UK",
+            "bullets": [
+              "Built Python and FastAPI endpoints for order tracking and wrote PostgreSQL migrations for new order fields.",
+              "Converted daily CSV imports into PostgreSQL jobs with validation for missing order IDs and duplicate rows.",
+              "Containerised the test environment with Docker so developers could run integration tests locally.",
+              "Added contract tests for the order API and documented how client teams could migrate to the new endpoints."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Selected Project",
+        "entries": [
+          {
+            "heading": "Payment replay tool",
+            "text": "Built a Python CLI that replays redacted payment events against a local service. Developers used it to reproduce timeout and duplicate-refund scenarios without connecting to production."
+          }
+        ]
+      },
+      {
+        "title": "Technical Skills",
+        "entries": [
+          {
+            "heading": "Languages and tools",
+            "text": "Python, SQL, PostgreSQL, FastAPI, Airflow, Docker, GitHub Actions, Grafana, pytest"
+          }
+        ]
+      },
+      {
+        "title": "Education",
+        "entries": [
+          {
+            "heading": "BSc Computer Science | Westhaven University",
+            "dates": "2019"
+          }
+        ]
+      }
+    ]
+  },
+  "letter": {
+    "date": "13 December 2026",
+    "recipient": [
+      "Hiring Manager",
+      "Aster Vale Technologies"
+    ],
+    "subject": "Application for Software Engineer, Payments | AV-204",
+    "salutation": "Dear Hiring Manager,",
+    "paragraphs": [
+      "I'm applying for the payments role because I'd like to work on the problems that come with running one checkout across several markets. At Kestrel Commerce, my work spans checkout, refunds and the data that finance uses to reconcile payments.",
+      "When checkout slowed down, I traced the extra time to a database query running once per item. I grouped the lookups into one query and compared the same p95 measure before and after the change. It fell from 420 ms to 190 ms.",
+      "Refund retries presented a different problem: a request could time out after it had already been processed. I added idempotency keys and wrote integration tests for duplicate requests and timeouts. I'd bring that approach to Aster Vale's payment services.",
+      "Thank you for considering my application. I'd be happy to discuss either project in more detail."
+    ],
+    "closing": "Kind regards,",
+    "signature": "Maya Chen"
+  }
+}
