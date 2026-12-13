@@ -1,6 +1,15 @@
 # ResumeKit
 
-Give Codex your CV and a job posting. ResumeKit asks about gaps, drafts a CV and cover letter for the role, and exports both as PDFs. When you apply somewhere else, it can reuse the facts you’ve already checked.
+![ResumeKit logo](docs/assets/resumekit-mark.svg)
+
+[![MIT license](docs/assets/mit-license.svg)](LICENSE)
+[![CI status](https://github.com/savanagrawal/resumekit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/savanagrawal/resumekit/actions/workflows/ci.yml)
+
+**An open-source resume and cover letter builder for Codex.**
+
+Share your CV or career notes and a job description. ResumeKit asks about gaps, drafts a CV and cover letter for the role, then exports both as PDFs with selectable text. Reuse your confirmed experience for the next application.
+
+[Quick start](#try-it) · [Sample CV and cover letter](#see-an-application) · [Test results](#test-results)
 
 ## See an application
 
