@@ -9,7 +9,7 @@
 
 Share your CV or career notes and a job description. ResumeKit asks about gaps, drafts a CV and cover letter for the role, then exports both as PDFs with selectable text. Reuse your confirmed experience for the next application.
 
-[Quick start](#try-it) · [Sample CV and cover letter](#see-an-application) · [Test results](#test-results)
+[Quick start](#try-it) · [Three-job demo](#applying-for-more-than-one-job) · [Test results](#test-results)
 
 ## See an application
 
@@ -45,7 +45,9 @@ The letter had room for the story behind the number, including how Maya found th
 
 Maya used the same work history for three applications. For payments she led with checkout latency. For platform engineering she led with deployment time. For data engineering she led with payment reconciliation. Her past job titles and dates stayed the same.
 
-![Maya’s career history branches into payments, platform engineering and data engineering applications](examples/fictional-application/one-profile-three-jobs.png)
+![Animated demo showing Maya’s original CV and the tailored CV and cover letter for each of three jobs](examples/fictional-application/three-job-demo.gif)
+
+[Follow the walkthrough in Codex](examples/fictional-application/README.md#try-the-same-workflow) · [See the static diagram](examples/fictional-application/one-profile-three-jobs.png)
 
 | Role | Files |
 | --- | --- |

@@ -1,6 +1,14 @@
-# Maya applies to Aster Vale
+# ResumeKit walkthrough: one CV, three job applications
 
 Maya and the employers in this example are fictional. Compare her [original CV](variants/general-draft/resume.pdf) and [letter](variants/general-draft/cover-letter.pdf) with the [CV](export/resume.pdf) and [letter](export/cover-letter.pdf) tailored to [the payments job](job-description.md).
+
+## Try the same workflow
+
+Open ResumeKit in Codex and [set up the PDF commands](../../docs/CODEX.md#install-the-pdf-commands). Select `$job-application-studio` in the composer, then use the [original CV](variants/general-draft/resume.pdf) and paste this prompt:
+
+> Use Maya Chen’s fictional CV to prepare three separate applications. For Aster Vale, focus on checkout performance and reliable refund retries. For Vela Infrastructure, focus on CI/CD and rollback checks. For Meridian Analytics, focus on SQL ingestion, validation and reconciliation. Ask me to confirm details missing from the CV. Keep her past titles and dates, then review and export a CV and cover letter for each job.
+
+Use the conversation below for the checkout and refund questions. For the other two jobs, Maya confirms that she moved two services to GitHub Actions and brought deployments from 18 minutes to 7, and that her Airflow job reconciled 120,000 payment records a day. The separately saved facts let Codex reuse the same evidence in later chats.
 
 ## Example conversation
 
@@ -36,11 +44,26 @@ The payments draft scores **95/100** in this illustrative review.
 | Readability | 13/15 | The first bullet is clear at a glance. Trim the profile if space is tight. |
 | PDF quality | 10/10 | The CV fits on one A4 page. Its headings, dates and bullets are selectable and read in order. |
 
-## The other applications
+## Compare the three applications
 
-| Job | What it asks for | Files |
-| --- | --- | --- |
-| Platform Engineer at Fictional Vela Infrastructure | CI/CD, safe rollbacks and developer tooling | [CV](variants/platform-engineer/resume.pdf) · [Letter](variants/platform-engineer/cover-letter.pdf) |
-| Data Engineer at Fictional Meridian Analytics | SQL, ingestion, validation and reconciliation | [CV](variants/data-engineer/resume.pdf) · [Letter](variants/data-engineer/cover-letter.pdf) |
+| Job | What leads the CV | What the letter explains | Finished PDFs |
+| --- | --- | --- | --- |
+| Software Engineer, Payments at Aster Vale | p95 checkout latency fell from 420 ms to 190 ms | How Maya found the extra database queries and tested refund retries | [CV](export/resume.pdf) · [Cover letter](export/cover-letter.pdf) |
+| Platform Engineer at Vela Infrastructure | Deployments went from 18 minutes to 7 | The rollback checks, alerts and runbook behind the change | [CV](variants/platform-engineer/resume.pdf) · [Cover letter](variants/platform-engineer/cover-letter.pdf) |
+| Data Engineer at Meridian Analytics | An Airflow job reconciled 120,000 records a day | How Maya flagged unmatched transactions and validated CSV imports | [CV](variants/data-engineer/resume.pdf) · [Cover letter](variants/data-engineer/cover-letter.pdf) |
 
-The [source JSON](application.json) and [other drafts](variants/) work with the [PDF export command](../../docs/DOCUMENT_FORMAT.md).
+Each version keeps Maya’s two past jobs and their dates. The opening and first bullet change with the vacancy. The letter adds context about the work.
+
+[Watch the demo](three-job-demo.gif) · [See the static diagram](one-profile-three-jobs.png) · [Read the payments vacancy](job-description.md)
+
+## Re-export the exact examples
+
+The demo uses the checked-in PDFs. To reproduce those files from the reviewed drafts, run these commands from the repo root after setup:
+
+```sh
+resumekit --input examples/fictional-application/application.json --output tmp/demo/payments
+resumekit --input examples/fictional-application/variants/platform-engineer.json --output tmp/demo/platform
+resumekit --input examples/fictional-application/variants/data-engineer.json --output tmp/demo/data
+```
+
+Use new output folders on subsequent runs. Each folder includes the PDFs, extracted text and an export manifest.
